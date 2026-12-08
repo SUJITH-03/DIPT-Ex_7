@@ -1,9 +1,9 @@
 # Ex-7 : Detect-the-lines-using-Hough-Transform
 
 ## Developed By
-Name: SUJITH A
+## Name: SUJITH A
 
-Register No: 212224230278
+## Register No: 212224230278
 
 ## Aim
 To implement a basic lane detection pipeline using OpenCV by completing missing code segments at specified locations.
@@ -28,7 +28,7 @@ import numpy as np
 import matplotlib.pyplot as plt
 
 # Step 2: Load the image using imread() from cv2 module
-image = cv2.imread(r"C:\Users\ADMIN\Downloads\Chess board.jpg")  # Replace 'image.jpg' with your image path
+image = cv2.imread(r"C:\Users\ADMIN\Downloads\ex.png")  # Replace 'image.jpg' with your image path
 
 # Step 3: Convert the image to grayscale
 gray_image = cv2.cvtColor(image, cv2.COLOR_BGR2GRAY)
@@ -68,21 +68,21 @@ plt.axis('off')
 ## Output
 ### Original image
 <br>
-<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/143bace7-4922-4f53-a3ea-60c90dfc7262" />
+<img width="340" height="410" alt="download" src="https://github.com/user-attachments/assets/493eb7c9-5dd3-4dd8-a4f9-238604e9669a" />
 
 ### Greyscale image
 <br>
-<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/912b57d9-1a68-4811-89ac-6b58ad855882" />
+<img width="340" height="410" alt="download" src="https://github.com/user-attachments/assets/c35cdd22-2fac-445d-b536-2d497ff7e273" />
 
 ### Canny edge detector
 <br>
-<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/7fbb7495-003b-400b-a6f1-0c8a6234cdae" />
 
+<img width="340" height="410" alt="download" src="https://github.com/user-attachments/assets/50129c13-8a90-4536-81fe-d2f95f2ccd61" />
 
 ### Hough Transform
 <br>
-<img width="389" height="410" alt="download" src="https://github.com/user-attachments/assets/33a86b9d-bb5b-457c-86e2-aab37f6313f4" />
 
+<img width="340" height="410" alt="download" src="https://github.com/user-attachments/assets/585c4828-9493-4953-a25f-9b6c05b7bfba" />
 
 ## Result
 Thus, the lane detection pipeline is successfully implemented by completing the missing code sections. The system detects and highlights lane lines effectively.
